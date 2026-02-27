@@ -1,0 +1,93 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+/*======================  TWO EQUAL COLUMNS  ====================== */
+.equal-columns-wrapper {
+    background-color: #ADD8E6; 
+    padding: 10px;
+}
+
+.row-equal {
+    display: flex;
+    gap: 10px;
+}
+
+.column-equal {
+    flex-grow: 1;
+}
+
+/*======================  THREE EQUAL COLUMNS  ====================== */
+.three-equal-columns-wrapper {
+    background-color: #ADD8E6; 
+    padding: 15px;
+}
+.three-equal-columns-wrapper .row-equal {
+    display: flex;
+    gap: 15px;
+}
+
+.three-equal-columns-wrapper .column-equal {
+    flex-grow: 1;
+}
+
+/*======================  THREE UNEQUAL COLUMNS  ====================== */
+.three-unequal-columns-wrapper {
+    background-color: #ADD8E6; 
+    padding: 12px;
+}
+
+.row-uneven {
+    display: flex;
+    gap: 12px;
+}
+
+.row-uneven > .column-uneven:nth-child(1) {
+    flex-grow: 2;
+}
+
+.row-uneven > .column-uneven:nth-child(2), 
+.row-uneven > .column-uneven:nth-child(3) {
+    flex-grow: 1;
+}
+
+/*======================  FOUR  COLUMNS + FOOTER ====================== */
+.four-equal-columns-wrapper {
+  background-color: #ADD8E6;
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.row-even-four {
+  display: flex;
+  gap: 12px;
+}
+
+.column-four-even {
+    flex-grow: 1;
+}
+
+/*======================  SHARED STYLES  ====================== */
+.column-uneven, 
+.column-four-even, 
+.column-one-even {
+    border: 2px solid #606060;
+}
+
+.column-1,
+.column-2,
+.column-3, 
+.column-4 {
+    height: 50px;
+    background-color: #808080; 
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-family: sans-serif;
+}
+
+
+

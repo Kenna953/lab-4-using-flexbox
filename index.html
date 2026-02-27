@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>using Flexbox</title>
+        <link rel="stylesheet" href="styles\styles.css">
+    </head>
+
+    <body>
+        <main>
+            <header>
+                <h1>Flexbox Lab</h1>
+                <p>All boxes have a height of 50px. <br>
+                    You may select any colour you like for the boxes and their borders.
+                </p>
+            </header>
+            <section>
+                <h2>Two equally sized columns</h2>
+                <p>The space between the columns, and between the columns and the outer box, is 10px.</p>
+                <div class="equal-columns-wrapper">
+                    <div class="row-equal">
+                        <div class="column-equal">
+                            <div class="column-1">
+                                1
+                            </div>
+                        </div>
+                        <div class="column-equal">
+                            <div class="column-2">
+                                2
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section>
+                <h2>Three equally sized columns</h2>
+                <p>The space between the columns, and between the columns and the outer box, is 15px.</p>
+                <div class="three-equal-columns-wrapper">
+                    <div class="row-equal">
+                        <div class="column-equal">
+                            <div class="column-1">
+                                1
+                            </div>
+                        </div>
+                        <div class="column-equal">
+                            <div class="column-2">
+                                2
+                            </div>
+                        </div>
+                        <div class="column-equal">
+                            <div class="column-3">
+                                3
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section>
+                <h2>Three unequal columns</h2>
+                <p>The first column is exactly double the width of the other two. <br>
+                    The space between columns, and between the columns and the outer box, is 12px. <br>
+                    Each inner box has a 2px border.
+                </p>
+
+                <div class="three-unequal-columns-wrapper">
+                    <div class="row-uneven">
+                        <div class="column-uneven">
+                            <div class="column-1">
+                                1
+                            </div>
+                        </div>
+                        <div class="column-uneven">
+                            <div class="column-2">
+                                2
+                            </div>
+                        </div>
+                        <div class="column-uneven">
+                            <div class="column-3">
+                                3
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section>
+                <h2>Four equally sized columns and a footer</h2>
+                <p>The space between columns, and between the columns and the outer box, is 12px.<br>
+                    Each inner box has a 2px border.
+                </p>
+                <div class="four-equal-columns-wrapper">
+                    <div class="row-even-four">
+                        <div class="column-four-even">
+                            <div class="column-1">
+                                1
+                            </div>
+                        </div>
+                        <div class="column-four-even">
+                            <div class="column-2">
+                                2
+                            </div>
+                        </div>
+                        <div class="column-four-even">
+                            <div class="column-3">
+                                3
+                            </div>
+                        </div>
+                        <div class="column-four-even">
+                            <div class="column-4">
+                                4
+                            </div>
+                        </div>
+                    </div>
+                    <footer>
+                        <div class="row-even-one">
+                            <div class="column-one-even">
+                                <div class="column-1">
+                                    footer
+                                </div>
+                            </div>
+                        </div>
+                    </footer>
+                </div>
+            </section>
+        </main>
+    </body>
+</html>
