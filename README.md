@@ -19,21 +19,7 @@
 - Each inner box has a 2px border.
 
 
-<header>
-                <h1>Flexbox Lab</h1>
-            </header>
 
- <p>
-                    All boxes have a height of 50px. <br>
-                    You may select any colour you like for the boxes and their borders.
-                </p>
-                <div class = flex-container>
-                    <h2>Two equally sized columns</h2>
-                        <p>he space between the columns, and between the columns and the outer box, is 15px.</p>
-                        <div class = equal-columns>   
-                        </div>
-                        <div class = equal-columns>    
-                        </div>
                     
 
                   
